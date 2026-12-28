@@ -1,0 +1,181 @@
+[en-us]
+name = "BitGauge"
+auth = "leinardi"
+descript = "BitGauge measures the link between a browser and a server you run yourself: a NAS on the LAN, a homelab box behind Wi-Fi, or your home server reached over a VPN from a phone. It gives honest numbers across the whole range those links span, from well under 1 Mbit/s on mobile over VPN to multi-Gbit LAN. It ships as one stateless Rust binary with an embedded web app, and the server never stores a result and never calls out."
+release_note = "Bundles BitGauge v0.2.1"
+important = "1. Runs as application user bitgauge-okm<br/>2. Access the app frontend for additional settings and logs <a href="/bitgauge-okm/">WebUI</a>"
+
+[de-de]
+name = "BitGauge"
+auth = "leinardi"
+descript = "BitGauge misst die Verbindung zwischen einem Browser und Ihrem eigenen Server: einem NAS im LAN, einem Homelab-Rechner über WLAN oder Ihrem Heimserver über VPN vom Smartphone. Es liefert verlässliche Werte über die gesamte Bandbreite – von deutlich unter 1 Mbit/s im Mobilfunk-VPN bis zu Multi-Gbit-LAN. Es wird als einzelne zustandslose Rust-Binärdatei mit eingebetteter Web-App ausgeliefert; der Server speichert keine Ergebnisse und baut keine externen Verbindungen auf."
+release_note = "Enthält BitGauge v0.2.1"
+important = "1. Läuft als Anwendungsbenutzer bitgauge-okm<br/>2. Öffnen Sie das App-Frontend für weitere Einstellungen und Protokolle <a href="/bitgauge-okm/">WebUI</a>"
+
+[es-es]
+name = "BitGauge"
+auth = "leinardi"
+descript = "BitGauge mide el enlace entre un navegador y un servidor propio: un NAS en la red local, un equipo homelab por Wi-Fi o tu servidor doméstico conectado por VPN desde el teléfono. Ofrece cifras precisas en todo el rango, desde menos de 1 Mbit/s en móvil por VPN hasta redes LAN multigigabit. Se distribuye como un único binario Rust sin estado con aplicación web integrada; el servidor nunca guarda resultados ni realiza conexiones externas."
+release_note = "Incluye BitGauge v0.2.1"
+important = "1. Se ejecuta como el usuario de aplicación bitgauge-okm<br/>2. Accede a la interfaz de la aplicación para más ajustes y registros <a href="/bitgauge-okm/">WebUI</a>"
+
+[fr-fr]
+name = "BitGauge"
+auth = "leinardi"
+descript = "BitGauge mesure le débit entre un navigateur et votre propre serveur : un NAS sur le réseau local, un serveur homelab en Wi-Fi ou votre serveur domestique joint en VPN depuis un smartphone. Il fournit des mesures fiables sur toute la plage, de moins de 1 Mbit/s sur mobile via VPN jusqu'au LAN multigigabit. Livré sous la forme d'un binaire Rust sans état avec interface web intégrée, le serveur ne stocke aucun résultat et n'effectue aucun appel externe."
+release_note = "Intègre BitGauge v0.2.1"
+important = "1. S'exécute sous l'utilisateur d'application bitgauge-okm<br/>2. Accédez à l'interface de l'application pour plus de paramètres et journaux <a href="/bitgauge-okm/">WebUI</a>"
+
+[hu-hu]
+name = "BitGauge"
+auth = "leinardi"
+descript = "A BitGauge a böngésző és a saját kiszolgáló közötti kapcsolatot méri: helyi hálózaton lévő NAS-t, Wi-Fi mögötti homelab gépet vagy telefonról VPN-en át elért otthoni szervert. Pontos értékeket ad a teljes tartományban, az 1 Mbit/s alatti mobil VPN-től a több gigabites LAN-ig. Egyetlen állapotmentes Rust binárisként érkezik beágyazott webalkalmazással; a szerver nem tárol eredményeket és nem létesít kimenő kapcsolatokat."
+release_note = "Tartalmazza a BitGauge v0.2.1 verziót"
+important = "1. A bitgauge-okm alkalmazásfelhasználóként fut<br/>2. További beállításokhoz és naplókhoz nyissa meg az alkalmazás felületét <a href="/bitgauge-okm/">WebUI</a>"
+
+[it-it]
+name = "BitGauge"
+auth = "leinardi"
+descript = "BitGauge misura il collegamento tra un browser e un server gestito da te: un NAS in LAN, un nodo homelab in Wi-Fi o il tuo server domestico raggiunto via VPN da smartphone. Fornisce valori reali su tutta la gamma di velocità, da ben sotto 1 Mbit/s su rete mobile via VPN fino a LAN multi-gigabit. Viene distribuito come un singolo binario Rust stateless con app web integrata; il server non memorizza alcun risultato e non effettua chiamate esterne."
+release_note = "Include BitGauge v0.2.1"
+important = "1. Viene eseguito come utente applicazione bitgauge-okm<br/>2. Accedi al frontend dell'app per ulteriori impostazioni e log <a href="/bitgauge-okm/">WebUI</a>"
+
+[ja-jp]
+name = "BitGauge"
+auth = "leinardi"
+descript = "BitGauge はブラウザと自宅サーバー（LAN 上の NAS、Wi-Fi 経由のホームラボ、スマートフォンから VPN 経由で接続する自宅サーバー）間の回線速度を測定します。モバイル VPN の 1 Mbit/s 未満からマルチギガビット LAN まで正確な数値を示します。Web アプリを内蔵した単一のステートレス Rust バイナリとして動作し、サーバーは測定結果を保存せず外部通信も行いません。"
+release_note = "BitGauge v0.2.1 を同梱"
+important = "1. アプリケーションユーザー bitgauge-okm として実行されます<br/>2. 追加の設定やログを確認するにはアプリフロントエンドにアクセスしてください <a href="/bitgauge-okm/">WebUI</a>"
+
+[ko-kr]
+name = "BitGauge"
+auth = "leinardi"
+descript = "BitGauge는 브라우저와 직접 운영하는 서버(LAN 상의 NAS, Wi-Fi 뒤의 홈랩 서버, 스마트폰에서 VPN으로 접속하는 홈 서버) 간의 연결 속도를 측정합니다. 모바일 VPN의 1 Mbit/s 미만부터 멀티 기가비트 LAN까지 전 구간에서 정직한 수치를 제공합니다. 웹 앱이 내장된 단일 무상태 Rust 바이너리로 제공되며, 서버는 결과를 저장하거나 외부로 통신하지 않습니다."
+release_note = "BitGauge v0.2.1 포함"
+important = "1. 애플리케이션 사용자 bitgauge-okm으로 실행됩니다<br/>2. 추가 설정 및 로그는 앱 프론트엔드에서 확인하세요 <a href="/bitgauge-okm/">WebUI</a>"
+
+[pl-pl]
+name = "BitGauge"
+auth = "leinardi"
+descript = "BitGauge mierzy łącze między przeglądarką a własnym serwerem: NAS-em w sieci LAN, serwerem homelab za Wi-Fi lub domowym serwerem dostępnym przez VPN ze smartfona. Podaje rzetelne wyniki w całym zakresie prędkości — od poniżej 1 Mbit/s na mobilnym VPN po wielogigabitowy LAN. Działa jako pojedynczy bezstanowy plik binarny Rust z wbudowaną aplikacją webową; serwer nigdy nie zapisuje wyników ani nie łączy się z sieciami zewnętrznymi."
+release_note = "Zawiera BitGauge v0.2.1"
+important = "1. Działa jako użytkownik aplikacji bitgauge-okm<br/>2. Otwórz interfejs aplikacji, aby uzyskać dostęp do dodatkowych ustawień i logów <a href="/bitgauge-okm/">WebUI</a>"
+
+[pt-pt]
+name = "BitGauge"
+auth = "leinardi"
+descript = "O BitGauge mede a ligação entre um navegador e um servidor próprio: um NAS na rede local, um servidor homelab via Wi-Fi ou o seu servidor doméstico acedido por VPN a partir de um telemóvel. Apresenta resultados reais em toda a gama, desde menos de 1 Mbit/s em VPN móvel até LAN multigigabit. É distribuído como um único binário Rust sem estado com aplicação web integrada; o servidor nunca guarda resultados nem efetua ligações externas."
+release_note = "Inclui o BitGauge v0.2.1"
+important = "1. Executa como o utilizador da aplicação bitgauge-okm<br/>2. Aceda à interface da aplicação para mais definições e registos <a href="/bitgauge-okm/">WebUI</a>"
+
+[ru-ru]
+name = "BitGauge"
+auth = "leinardi"
+descript = "BitGauge измеряет скорость соединения между браузером и вашим собственным сервером: NAS в локальной сети, домашним сервером за Wi-Fi или сервером, доступным со смартфона через VPN. Он показывает точные значения во всём диапазоне — от менее 1 Мбит/с по мобильному VPN до мультигигабитной LAN. Поставляется как единый Rust-бинарник без сохранения состояния со встроенным веб-интерфейсом; сервер не хранит результаты и не обращается к внешним ресурсам."
+release_note = "Включает BitGauge v0.2.1"
+important = "1. Запускается от имени пользователя приложения bitgauge-okm<br/>2. Откройте веб-интерфейс приложения для дополнительных настроек и журналов <a href="/bitgauge-okm/">WebUI</a>"
+
+[tr-tr]
+name = "BitGauge"
+auth = "leinardi"
+descript = "BitGauge, bir tarayıcı ile kendi çalıştırdığınız sunucu arasındaki bağlantıyı ölçer: LAN üzerindeki bir NAS, Wi-Fi arkasındaki bir homelab bilgisayarı veya telefondan VPN ile erişilen ev sunucusu. Mobil VPN'de 1 Mbit/s altından çok gigabitlik LAN'a kadar tüm aralıkta gerçekçi sonuçlar sunar. Gömülü web uygulamasına sahip tek bir durumsuz Rust ikilisi olarak çalışır; sunucu hiçbir sonucu saklamaz ve dış ağlara istek göndermez."
+release_note = "BitGauge v0.2.1 sürümünü içerir"
+important = "1. bitgauge-okm uygulama kullanıcısı olarak çalışır<br/>2. Ek ayarlar ve günlükler için uygulama arayüzüne erişin <a href="/bitgauge-okm/">WebUI</a>"
+
+[zh-cn]
+name = "BitGauge"
+auth = "leinardi"
+descript = "BitGauge 用于测量浏览器与您自建服务器之间的真实链路速度，无论是局域网中的 NAS、Wi-Fi 后的家庭实验室设备，还是手机通过 VPN 访问的家庭服务器。它能在从低于 1 Mbit/s 的移动 VPN 到数千兆局域网的完整范围内提供真实准确的测速结果。程序以单个内置 Web 应用的无状态 Rust 二进制文件运行，服务端不保存任何结果，也不发起任何外联请求。"
+release_note = "内置 BitGauge v0.2.1"
+important = "1. 以应用用户 bitgauge-okm 身份运行<br/>2. 访问应用前端以查看更多设置和日志 <a href="/bitgauge-okm/">WebUI</a>"
+
+[zh-hk]
+name = "BitGauge"
+auth = "leinardi"
+descript = "BitGauge 用於測量瀏覽器與您自建伺服器之間的真實連線速度，無論是區網中的 NAS、Wi-Fi 後的家庭實驗室主機，還是手機透過 VPN 存取的家庭伺服器。它能在低於 1 Mbit/s 的流動 VPN 至數千兆區網的完整範圍內提供準確數值。程式以單一內建 Web 應用的無狀態 Rust 執行檔運行，伺服器不會儲存任何結果，亦不會對外發起連線。"
+release_note = "內置 BitGauge v0.2.1"
+important = "1. 以應用程式使用者 bitgauge-okm 身份執行<br/>2. 存取應用程式前端以查看更多設定和日誌 <a href="/bitgauge-okm/">WebUI</a>"
+
+[cs-cz]
+name = "BitGauge"
+auth = "leinardi"
+descript = "BitGauge měří spojení mezi prohlížečem a vlastním serverem: NAS v síti LAN, homelab za Wi-Fi nebo domácí server dostupný z telefonu přes VPN. Poskytuje přesná čísla v celém rozsahu, od méně než 1 Mbit/s na mobilní VPN až po multigigabitovou LAN. Dodává se jako jediný bezstavový Rust binární soubor s vestavěnou webovou aplikací; server neukládá výsledky a nenavazuje odchozí spojení."
+release_note = "Obsahuje BitGauge v0.2.1"
+important = "1. Běží jako aplikační uživatel bitgauge-okm<br/>2. Otevřete rozhraní aplikace pro další nastavení a protokoly <a href="/bitgauge-okm/">WebUI</a>"
+
+[da-dk]
+name = "BitGauge"
+auth = "leinardi"
+descript = "BitGauge måler forbindelsen mellem en browser og din egen server: en NAS på LAN, en homelab-maskine bag Wi-Fi eller din hjemmeserver nået via VPN fra en telefon. Det giver ærlige tal over hele spektret, fra langt under 1 Mbit/s på mobil-VPN til multi-Gbit LAN. Det leveres som én tilstandsløs Rust-binær med indbygget webapp; serveren gemmer aldrig resultater og kalder aldrig ud på nettet."
+release_note = "Indeholder BitGauge v0.2.1"
+important = "1. Kører som applikationsbrugeren bitgauge-okm<br/>2. Åbn appens frontend for flere indstillinger og logfiler <a href="/bitgauge-okm/">WebUI</a>"
+
+[nl-nl]
+name = "BitGauge"
+auth = "leinardi"
+descript = "BitGauge meet de verbinding tussen een browser en je eigen server: een NAS op het LAN, een homelab-server achter wifi of je thuisserver via VPN vanaf een telefoon. Het levert eerlijke cijfers over het hele bereik, van ruim onder 1 Mbit/s via mobiele VPN tot multi-Gbit LAN. Het wordt geleverd als één stateless Rust-binary met ingebouwde webapp; de server slaat geen resultaten op en maakt geen externe verbindingen."
+release_note = "Bevat BitGauge v0.2.1"
+important = "1. Draait als applicatiegebruiker bitgauge-okm<br/>2. Open de app-frontend voor extra instellingen en logboeken <a href="/bitgauge-okm/">WebUI</a>"
+
+[nb-no]
+name = "BitGauge"
+auth = "leinardi"
+descript = "BitGauge måler forbindelsen mellom en nettleser og din egen server: en NAS på lokalnettet, en homelab-maskin bak Wi-Fi eller hjemmeserveren din over VPN fra mobil. Det gir ærlige tall over hele spekteret, fra godt under 1 Mbit/s på mobil-VPN til multigigabit LAN. Det leveres som én tilstandsløs Rust-binærfil med innebygd webapp; serveren lagrer aldri resultater og ringer aldri ut."
+release_note = "Inkluderer BitGauge v0.2.1"
+important = "1. Kjører som applikasjonsbrukeren bitgauge-okm<br/>2. Åpne appens grensesnitt for flere innstillinger og logger <a href="/bitgauge-okm/">WebUI</a>"
+
+[sv-se]
+name = "BitGauge"
+auth = "leinardi"
+descript = "BitGauge mäter länken mellan en webbläsare och din egen server: en NAS på LAN, en homelab-server bakom Wi-Fi eller din hemserver via VPN från mobilen. Det ger ärliga siffror över hela intervallet, från långt under 1 Mbit/s på mobil-VPN till multigigabit-LAN. Det levereras som en enda tillståndslös Rust-binär med inbyggd webbapp; servern lagrar aldrig resultat och gör inga externa anrop."
+release_note = "Innehåller BitGauge v0.2.1"
+important = "1. Körs som applikationsanvändaren bitgauge-okm<br/>2. Öppna appens gränssnitt för fler inställningar och loggar <a href="/bitgauge-okm/">WebUI</a>"
+
+[el-gr]
+name = "BitGauge"
+auth = "leinardi"
+descript = "Το BitGauge μετρά τη σύνδεση μεταξύ ενός προγράμματος περιήγησης και του δικού σας διακομιστή: ενός NAS στο LAN, ενός homelab μέσω Wi-Fi ή του οικιακού σας διακομιστή μέσω VPN από κινητό. Παρέχει ακριβείς μετρήσεις σε όλο το εύρος, από κάτω από 1 Mbit/s σε κινητό VPN έως multi-Gbit LAN. Διατίθεται ως ένα αυτόνομο εκτελέσιμο Rust χωρίς αποθήκευση κατάστασης με ενσωματωμένη εφαρμογή ιστού· ο διακομιστής δεν αποθηκεύει αποτελέσματα ούτε πραγματοποιεί εξωτερικές συνδέσεις."
+release_note = "Περιλαμβάνει το BitGauge v0.2.1"
+important = "1. Εκτελείται ως χρήστης εφαρμογής bitgauge-okm<br/>2. Ανοίξτε το περιβάλλον της εφαρμογής για επιπλέον ρυθμίσεις και αρχεία καταγραφής <a href="/bitgauge-okm/">WebUI</a>"
+
+[ro-ro]
+name = "BitGauge"
+auth = "leinardi"
+descript = "BitGauge măsoară conexiunea dintre un browser și propriul tău server: un NAS din rețeaua LAN, un sistem homelab prin Wi-Fi sau serverul de acasă accesat prin VPN de pe telefon. Oferă valori reale pe întreaga gamă, de la sub 1 Mbit/s pe VPN mobil până la LAN multigigabit. Este livrat ca un singur binar Rust fără stare cu aplicație web integrată; serverul nu stochează rezultate și nu efectuează apeluri externe."
+release_note = "Include BitGauge v0.2.1"
+important = "1. Rulează ca utilizatorul de aplicație bitgauge-okm<br/>2. Accesează interfața aplicației pentru setări și jurnale suplimentare <a href="/bitgauge-okm/">WebUI</a>"
+
+[th-th]
+name = "BitGauge"
+auth = "leinardi"
+descript = "BitGauge วัดความเร็วการเชื่อมต่อระหว่างเบราว์เซอร์กับเซิร์ฟเวอร์ที่คุณโฮสต์เอง ไม่ว่าจะเป็น NAS ในเครือข่าย LAN เครื่องโฮมแล็บผ่าน Wi-Fi หรือเซิร์ฟเวอร์ที่บ้านผ่าน VPN จากมือถือ ให้ผลลัพธ์ที่แม่นยำครอบคลุมตั้งแต่ต่ำกว่า 1 Mbit/s บน VPN มือถือไปจนถึง LAN ระดับมัลติกิกะบิต ทำงานเป็นไบนารี Rust แบบไร้สถานะไฟล์เดียวพร้อมเว็บแอปในตัว เซิร์ฟเวอร์ไม่เก็บผลทดสอบและไม่เชื่อมต่อออกภายนอก"
+release_note = "รวม BitGauge v0.2.1"
+important = "1. ทำงานในฐานะผู้ใช้แอปพลิเคชัน bitgauge-okm<br/>2. เปิดหน้าเว็บแอปเพื่อดูการตั้งค่าเพิ่มเติมและบันทึก <a href="/bitgauge-okm/">WebUI</a>"
+
+[vi-vn]
+name = "BitGauge"
+auth = "leinardi"
+descript = "BitGauge đo tốc độ kết nối giữa trình duyệt và máy chủ do bạn tự vận hành: NAS trong mạng LAN, máy chủ homelab qua Wi-Fi hoặc máy chủ tại nhà truy cập qua VPN từ điện thoại. Ứng dụng cung cấp số liệu trung thực trên toàn dải tốc độ, từ dưới 1 Mbit/s trên VPN di động đến LAN đa gigabit. Đóng gói trong một tệp nhị phân Rust không trạng thái tích hợp sẵn ứng dụng web; máy chủ không lưu kết quả và không gọi ra ngoài."
+release_note = "Đóng gói kèm BitGauge v0.2.1"
+important = "1. Chạy dưới quyền người dùng ứng dụng bitgauge-okm<br/>2. Truy cập giao diện ứng dụng để xem thêm cài đặt và nhật ký <a href="/bitgauge-okm/">WebUI</a>"
+
+[id-id]
+name = "BitGauge"
+auth = "leinardi"
+descript = "BitGauge mengukur kecepatan koneksi antara peramban dan server yang Anda jalankan sendiri: NAS di LAN, server homelab lewat Wi-Fi, atau server rumah yang diakses melalui VPN dari ponsel. Memberikan angka yang akurat di seluruh rentang kecepatan, dari di bawah 1 Mbit/s pada VPN seluler hingga LAN multi-gigabit. Hadir sebagai satu biner Rust tanpa status dengan aplikasi web tertanam; server tidak menyimpan hasil dan tidak melakukan panggilan keluar."
+release_note = "Menyertakan BitGauge v0.2.1"
+important = "1. Berjalan sebagai pengguna aplikasi bitgauge-okm<br/>2. Buka antarmuka aplikasi untuk pengaturan dan log tambahan <a href="/bitgauge-okm/">WebUI</a>"
+
+[ar-sa]
+name = "BitGauge"
+auth = "leinardi"
+descript = "يقيس BitGauge سرعة الاتصال بين المتصفح وخادم تديره بنفسك: جهاز NAS على الشبكة المحلية، أو خادم homelab عبر Wi-Fi، أو خادمك المنزلي عبر VPN من الهاتف. يقدم أرقاماً دقيقة عبر كامل النطاق من أقل من 1 ميجابت/ثانية عبر VPN للهاتف حتى شبكات LAN متعددة الجيجابت. يعمل كملف ثنائي واحد بلغة Rust دون حفظ للحالة مع تطبيق ويب مدمج، ولا يخزن الخادم أي نتائج ولا يجري أي اتصالات خارجية."
+release_note = "يتضمن BitGauge الإصدار v0.2.1"
+important = "1. يعمل كمستخدم التطبيق bitgauge-okm<br/>2. افتح واجهة التطبيق لمزيد من الإعدادات والسجلات <a href="/bitgauge-okm/">WebUI</a>"
+
+[he-il]
+name = "BitGauge"
+auth = "leinardi"
+descript = "BitGauge מודד את הקישור בין דפדפן לשרת שבבעלותך: NAS ברשת המקומית, שרת homelab מאחורי Wi-Fi או השרת הביתי דרך VPN מהטלפון. הוא מספק נתונים אמינים בכל הטווח, מהרבה מתחת ל-1 Mbit/s ב-VPN סלולרי ועד LAN רב-גיגהביט. הכלי מופץ כקובץ בינארי יחיד וחסר-מצב ב-Rust עם אפליקציית ווב מוטמעת; השרת אינו שומר תוצאות ואינו יוצר קשר חיצוני."
+release_note = "כולל את BitGauge גרסה v0.2.1"
+important = "1. פועל כמשתמש היישום bitgauge-okm<br/>2. פתח את ממשק היישום להגדרות ולוגים נוספים <a href="/bitgauge-okm/">WebUI</a>"
